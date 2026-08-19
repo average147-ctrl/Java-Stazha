@@ -1,0 +1,13 @@
+### Создание шаблона
+POST http://localhost:8080/api/templates
+Content-Type: application/json
+
+{
+"code":   "welcome_email",
+"name": "Приветственное письмо",
+"description": "",
+"type": "MESSAGE"
+}
+
+### Вывод всех шаблонов
+GET http://localhost:8080/api/templates
